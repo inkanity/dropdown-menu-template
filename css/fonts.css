@@ -1,0 +1,23 @@
+@font-face {
+  font-family: "Manrope";
+  font-weight: 200;
+  src: url("../fonts/ManropeExtraLight.woff2");
+}
+
+@font-face {
+  font-family: "Manrope";
+  font-weight: 600;
+  src: url("../fonts/ManropeSemiBold.woff2");
+}
+
+@font-face {
+  font-family: "Manrope";
+  font-weight: 700;
+  src: url("../fonts/ManropeBold.woff2");
+}
+
+@font-face {
+  font-family: "Manrope";
+  font-weight: 800;
+  src: url("../fonts/ManropeExtraBold.woff2");
+}
